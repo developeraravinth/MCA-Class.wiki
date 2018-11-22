@@ -2,7 +2,7 @@
 class Employee{
 	Employee(String n, double s){
 	name = n;
-	salary s;
+	salary = s;
 	}
 	
 	public void setSalary(double s){
@@ -36,7 +36,7 @@ class Manager extends Employee{
 	}
 	
 	public double getSalary(){
-	double basesalary = super.getsalary();
+	double basesalary = super.getSalary();
 	return basesalary + bonus;
 	}
 
